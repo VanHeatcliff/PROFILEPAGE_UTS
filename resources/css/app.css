@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+/* Scroll-reveal base state */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delay helpers */
+.delay-100 { transition-delay: 0.1s; }
+.delay-200 { transition-delay: 0.2s; }
+.delay-300 { transition-delay: 0.3s; }
+.delay-400 { transition-delay: 0.4s; }
+.delay-500 { transition-delay: 0.5s; }
+
+/* Avatar float */
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-6px); }
+}
+.float-anim { animation: floatY 4s ease-in-out infinite; }
+
+/* Ring pulse */
+@keyframes ringPulse {
+  0%, 100% { border-color: #3b82f6; }
+  50%       { border-color: #93c5fd; }
+}
+.ring-pulse { animation: ringPulse 3s ease infinite; }
+
+/* Status dot pulse */
+@keyframes dotPulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
+}
+.dot-pulse { animation: dotPulse 2s ease infinite; }
+
+/* Typewriter cursor */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+.cursor::after {
+  content: '|';
+  color: #3b82f6;
+  animation: blink 1s step-end infinite;
+  margin-left: 2px;
+}
+
+/* Skill tag hover */
+.skill-tag {
+  transition: all 0.2s ease;
+}
+.skill-tag:hover {
+  border-color: #93c5fd !important;
+  color: #1d4ed8 !important;
+  background-color: #eff6ff !important;
+}
+
+/* Project card hover lift */
+.proj-card {
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+.proj-card:hover {
+  transform: translateY(-4px);
+  border-color: #93c5fd;
+}
+
+/* Blog item arrow */
+.blog-arrow-icon {
+  transition: transform 0.2s ease;
+}
+.blog-item:hover .blog-arrow-icon {
+  transform: translateX(3px);
+}
+
+/* Button ripple */
+@keyframes ripple {
+  to { transform: scale(4); opacity: 0; }
+}
+.btn-ripple {
+  position: relative;
+  overflow: hidden;
+}
+.btn-ripple .ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.3);
+  transform: scale(0);
+  animation: ripple 0.5s linear;
+  pointer-events: none;
+}
+
+body {
+  background: radial-gradient(circle at 20% 20%, #dbeafe 0%, transparent 40%),
+              radial-gradient(circle at 80% 80%, #e9d5ff 0%, transparent 40%),
+              radial-gradient(circle at 40% 70%, #bfdbfe 0%, transparent 40%),
+              #f8fafc;
+  min-height: 100vh;
+}
