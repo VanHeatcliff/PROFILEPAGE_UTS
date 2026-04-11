@@ -30,15 +30,10 @@
       </p>
 
       <div class="flex gap-3 mb-8 reveal delay-300">
-        <a href="{{ route('portfolio') }}"
+        <a href="{{ route('home') }}#portfolio"
            class="btn-ripple bg-blue-600 hover:bg-blue-700 text-white text-sm
                   px-6 py-3 rounded-lg transition-all hover:-translate-y-0.5">
           Lihat Portfolio
-        </a>
-        <a href="/cv.pdf" download
-           class="btn-ripple bg-white text-blue-600 border border-blue-200 text-sm
-                  px-6 py-3 rounded-lg hover:bg-blue-50 transition-all">
-          Download CV
         </a>
       </div>
 
@@ -68,12 +63,7 @@
         <div class="w-36 h-36 rounded-full border-2 ring-pulse flex items-center justify-center">
           <div class="w-[122px] h-[122px] rounded-full bg-blue-100 overflow-hidden
                       flex flex-col items-center justify-center">
-            {{--
-              Ganti konten di bawah ini dengan foto asli:
-              <img src="{{ asset('images/photo.jpg') }}" class="w-full h-full object-cover" alt="Foto">
-            --}}
-            <div class="w-10 h-10 bg-blue-300 rounded-full"></div>
-            <div class="w-[68px] h-9 bg-blue-300 rounded-t-[40px] mt-1.5"></div>
+            <img src="{{ asset('images/photo.jpg') }}" class="w-full h-full object-cover" alt="Foto">
           </div>
         </div>
         <span class="absolute bottom-1 right-1 w-5 h-5 bg-emerald-500 rounded-full
@@ -103,11 +93,10 @@
       {{-- Sosial --}}
       <div class="flex gap-2 reveal delay-500">
         @foreach([
-          ['GitHub',   'M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.868-.013-1.703-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z'],
-          ['LinkedIn', 'M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z M4 6a2 2 0 100-4 2 2 0 000 4z'],
-          ['Twitter',  'M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z'],
-        ] as [$name, $path])
-        <a title="{{ $name }}"
+          ['GitHub',   'https://github.com/VanHeatcliff', 'M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.868-.013-1.703-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z'],
+          ['LinkedIn', 'https://www.linkedin.com/in/faiz-azzam-attanthowi/', 'M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z M4 6a2 2 0 100-4 2 2 0 000 4z'],
+        ] as [$name, $link, $path])
+        <a href="{{ $link }}" target="_blank" rel="noopener noreferrer" title="{{ $name }}"
            class="w-9 h-9 bg-white border border-slate-200 rounded-lg flex items-center
                   justify-center hover:border-blue-300 hover:bg-blue-50 transition-all group">
           <svg class="w-4 h-4 fill-slate-400 group-hover:fill-blue-500 transition-colors"
@@ -164,7 +153,7 @@
 </section>
 
 {{-- ═══════════ PORTFOLIO ═══════════ --}}
-<section class="max-w-5xl mx-auto px-6 py-16 border-b border-slate-100 bg-slate-50/50">
+<section id="portfolio" class="max-w-5xl mx-auto px-6 py-16 border-b border-slate-100 bg-slate-50/50">
   <div class="flex justify-between items-end mb-8">
     <div class="reveal">
       <p class="text-xs text-blue-500 tracking-widest font-medium mb-2">PORTFOLIO</p>
@@ -211,51 +200,6 @@
             {{ $tech }}
           </span>
           @endforeach
-        </div>
-      </div>
-    </a>
-    @endforeach
-  </div>
-</section>
-
-{{-- ═══════════ BLOG ═══════════ --}}
-<section class="max-w-5xl mx-auto px-6 py-16 border-b border-slate-100">
-  <div class="flex justify-between items-end mb-8">
-    <div class="reveal">
-      <p class="text-xs text-blue-500 tracking-widest font-medium mb-2">BLOG</p>
-      <h2 class="text-2xl font-light text-slate-900">Artikel terbaru</h2>
-    </div>
-    <a href="{{ route('blog.index') }}"
-       class="reveal text-sm text-blue-500 hover:text-blue-700 flex items-center gap-1 group">
-      Semua artikel
-      <span class="group-hover:translate-x-1 transition-transform inline-block">→</span>
-    </a>
-  </div>
-  <div class="flex flex-col divide-y divide-slate-100 border border-slate-100 rounded-xl overflow-hidden">
-    @foreach($latestPosts as $i => $post)
-    <a href="{{ route('blog.show', $post) }}"
-       class="blog-item reveal delay-{{ ($i+1)*100 }} flex justify-between items-center
-              px-5 py-4 bg-white hover:bg-slate-50 transition-colors group">
-      <div>
-        <span class="inline-block text-[11px] font-medium text-blue-600 bg-blue-50
-                     px-2 py-0.5 rounded mb-1.5">
-          {{ $post->category }}
-        </span>
-        <p class="text-sm font-medium text-slate-800 group-hover:text-blue-600 transition-colors">
-          {{ $post->title }}
-        </p>
-        <p class="text-xs text-slate-400 mt-1">{{ $post->reading_time }} min read</p>
-      </div>
-      <div class="flex flex-col items-end gap-2 ml-4 flex-shrink-0">
-        <span class="text-xs text-slate-400">
-          {{ $post->published_at->format('M j, Y') }}
-        </span>
-        <div class="w-7 h-7 bg-slate-100 rounded-lg flex items-center justify-center
-                    group-hover:bg-blue-100 transition-colors">
-          <svg class="w-3 h-3 blog-arrow-icon" fill="none"
-               stroke="{{ '#94a3b8' }}" stroke-width="2" viewBox="0 0 12 12">
-            <path d="M2 6h8M6 2l4 4-4 4"/>
-          </svg>
         </div>
       </div>
     </a>

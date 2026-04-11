@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -20,13 +20,9 @@
            class="text-sm text-slate-500 px-4 py-2 rounded-full hover:text-blue-600 hover:bg-blue-50 transition-all">
           About
         </a>
-        <a href="{{ route('portfolio') }}"
+        <a href="{{ route('home') }}#portfolio"
            class="text-sm text-slate-500 px-4 py-2 rounded-full hover:text-blue-600 hover:bg-blue-50 transition-all">
           Portfolio
-        </a>
-        <a href="{{ route('blog.index') }}"
-           class="text-sm text-slate-500 px-4 py-2 rounded-full hover:text-blue-600 hover:bg-blue-50 transition-all">
-          Blog
         </a>
         <a href="{{ route('contact') }}"
            class="text-sm text-blue-600 bg-blue-50 border border-blue-200 px-4 py-2 rounded-full hover:bg-blue-100 transition-all ml-2">
@@ -45,12 +41,10 @@
         &mdash; &copy; {{ date('Y') }} Faiz Azzam Attanthowi
       </p>
       <div class="flex gap-6">
-        <a href="https://github.com/username"
+        <a href="https://github.com/VanHeatcliff"
            class="text-xs text-slate-400 hover:text-blue-500 transition-colors">GitHub</a>
-        <a href="https://linkedin.com/in/username"
+        <a href="https://www.linkedin.com/in/faiz-azzam-attanthowi/"
            class="text-xs text-slate-400 hover:text-blue-500 transition-colors">LinkedIn</a>
-        <a href="https://twitter.com/username"
-           class="text-xs text-slate-400 hover:text-blue-500 transition-colors">Twitter</a>
       </div>
     </div>
   </footer>
