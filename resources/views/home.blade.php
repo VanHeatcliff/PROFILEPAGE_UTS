@@ -41,9 +41,10 @@
         @foreach([
           ['Laravel',    '#ef4444'],
           ['Vue.js',     '#42b883'],
-          ['TailwindCSS','#38bdf8'],
+          ['Golang','#38bdf8'],
+          ['Python', '#fafa26ff'],
           ['MySQL',      '#f59e0b'],
-          ['Redis',      '#dc382d'],
+          ['PosgreSQL',      '#1580ebff'],
         ] as [$label, $color])
         <span class="skill-tag flex items-center gap-2 bg-slate-50 border border-slate-200
                      text-slate-500 text-xs px-3 py-1.5 rounded-full cursor-default">
@@ -78,10 +79,10 @@
       {{-- Stat grid --}}
       <div class="grid grid-cols-2 gap-2 w-full reveal delay-400">
         @foreach([
-          ['5+', 'Tahun exp'],
-          ['40+', 'Project'],
-          ['98%', 'Satisfied'],
-          ['12', 'Artikel'],
+          ['4', 'Semester'],
+          ['5+', 'Project Kompleks'],
+          ['90%', 'Github Repos'],
+          ['6', 'Tech Stack'],
         ] as [$num, $label])
         <div class="bg-white border border-slate-100 rounded-xl p-3 text-center">
           <div class="text-xl font-semibold text-blue-600">{{ $num }}</div>
@@ -119,13 +120,13 @@
   <div class="grid grid-cols-2 gap-3 mb-6">
     @foreach([
       ['M2 3h20v14H2z M8 21h8M12 17v4', 'Clean code & best practice',
-       'Menulis kode yang mudah dibaca, di-maintain, dan di-scale — mengikuti prinsip SOLID dan design pattern.'],
+       'Berkomitmen pada arsitektur perangkat lunak yang terstruktur. Saya terbiasa menerapkan pola desain seperti MVC pada Laravel dan Repository Pattern menggunakan Golang (Gin) untuk memastikan codebase tetap modular, mudah dikelola, dan siap dikembangkan oleh tim.'],
       ['M13 2L3 14h9l-1 8 10-12h-9l1-8z', 'Performa & optimasi',
-       'Pengalaman tuning N+1 query, caching Redis, dan arsitektur efisien untuk traffic tinggi.'],
+       'Merancang sistem yang responsif dengan efisiensi resource. Memiliki pengalaman mengintegrasikan pemrosesan berat secara mulus, seperti implementasi model Deep Learning (YOLOv8) dan API pihak ketiga ke dalam aplikasi, tanpa mengorbankan waktu respons server.'],
       ['M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z M12 6v6l4 2', 'Delivery tepat waktu',
-       'Metodologi Agile, estimasi realistis, dan komunikasi transparan sepanjang project.'],
+       'Disiplin dalam memanajemen waktu dan prioritas pengembangan. Mampu memecah arsitektur sistem yang kompleks—seperti platform reservasi penginapan dan aplikasi konsultasi kampus—menjadi task terukur, memastikan proyek rilis secara iteratif dan sesuai tenggat waktu.'],
       ['M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2 M9 11a4 4 0 100-8 4 4 0 000 8z M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75', 'Kolaborasi tim',
-       'Berpengalaman remote & on-site. Aktif code review, dokumentasi, dan mentoring junior dev.'],
+       'Bekerja secara kooperatif dalam ekosistem kolaborasi codebase. Sangat familiar dengan version control (Git/GitHub) dan dinamika tim, mulai dari branch management, pengelolaan workspace bersama, hingga resolusi merge conflict dengan komunikasi yang proaktif.'],
     ] as $i => [$icon, $title, $desc])
     <div class="reveal delay-{{ ($i+1)*100 }} bg-white border border-slate-100 rounded-xl p-5
                 hover:border-blue-200 hover:-translate-y-1 transition-all cursor-default group">
@@ -142,8 +143,8 @@
     @endforeach
   </div>
   <div class="flex flex-wrap gap-2 reveal delay-500">
-    @foreach(['Laravel 11','PHP 8.3','Vue 3','Inertia.js','Livewire','Filament',
-              'TailwindCSS','MySQL','Redis','Docker','Nginx','GitHub Actions'] as $sk)
+    @foreach(['Laravel 12','PHP','Vue 3','Inertia.js','Flutter','YOLOv8',
+              'TailwindCSS','MySQL','PosgreSQL','Docker','Nginx','GitHub Actions'] as $sk)
     <span class="skill-tag bg-slate-50 border border-slate-200 text-slate-500
                  text-xs px-3 py-1.5 rounded-md cursor-default">
       {{ $sk }}
