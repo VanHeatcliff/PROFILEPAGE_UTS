@@ -5,34 +5,34 @@
 
 {{-- ═══════════ HERO ═══════════ --}}
 <section class="max-w-5xl mx-auto px-6">
-  <div class="grid grid-cols-[1fr_260px] min-h-[420px] border-b border-slate-100">
+  <div class="grid grid-cols-[1fr_260px] min-h-[420px] border-b border-zinc-800/80">
 
     {{-- Teks kiri --}}
     <div class="py-16 pr-12 flex flex-col justify-center">
       <div class="flex items-center gap-2 mb-5 reveal">
         <span class="w-2 h-2 rounded-full bg-emerald-500 dot-pulse"></span>
-        <span class="text-xs text-emerald-600 font-medium tracking-wide">
+        <span class="text-xs text-emerald-400 font-medium tracking-wide">
           Available for new portofolio
         </span>
       </div>
 
-      <h1 class="text-5xl font-light text-slate-900 leading-tight mb-2 reveal delay-100">
+      <h1 class="text-5xl font-light text-zinc-100 leading-tight mb-2 reveal delay-100">
         Hi, saya<br>
-        <span class="font-semibold text-blue-600 cursor">Faiz Azzam Attanthowi</span>
+        <span class="font-semibold text-indigo-400 cursor">Faiz Azzam Attanthowi</span>
       </h1>
 
-      <p class="text-xs text-slate-400 tracking-widest mb-5 reveal delay-200">
+      <p class="text-xs text-zinc-500 tracking-widest mb-5 reveal delay-200">
         FULL STACK DEVELOPER &nbsp;·&nbsp; BACKEND SPECIALIST
       </p>
 
-      <p class="text-sm text-slate-500 leading-relaxed max-w-sm mb-8 reveal delay-200">
+      <p class="text-sm text-zinc-400 leading-relaxed max-w-sm mb-8 reveal delay-200">
         Saya adalah Backend Developer yang bersemangat dalam membangun sistem yang efisien dan skalabel. Saya memiliki pengalaman merancang backend Laravel yang terintegrasi dengan AI untuk digitalisasi sistem pemesanan Hotel Arca di Lombok, serta merancang infrastruktur data untuk Chloris-AI, sebuah aplikasi cerdas pendeteksi tanaman. Selain tangguh di ekosistem PHP, saya juga aktif mengembangkan API berkinerja tinggi menggunakan Go (Golang) 
       </p>
 
       <div class="flex gap-3 mb-8 reveal delay-300">
         <a href="{{ route('home') }}#portfolio"
-           class="btn-ripple bg-blue-600 hover:bg-blue-700 text-white text-sm
-                  px-6 py-3 rounded-lg transition-all hover:-translate-y-0.5">
+           class="btn-ripple bg-indigo-600 hover:bg-indigo-500 text-white text-sm
+                  px-6 py-3 rounded-lg transition-all hover:-translate-y-0.5 border border-indigo-500/50">
           Lihat Portfolio
         </a>
       </div>
@@ -40,14 +40,14 @@
       <div class="flex flex-wrap gap-2 reveal delay-400">
         @foreach([
           ['Laravel',    '#ef4444'],
-          ['Vue.js',     '#42b883'],
+          ['Java',     '#42b883'],
           ['Golang','#38bdf8'],
-          ['Python', '#fafa26ff'],
+          ['Python', '#fafa26'],
           ['MySQL',      '#f59e0b'],
-          ['PosgreSQL',      '#1580ebff'],
+          ['PosgreSQL',      '#1580eb'],
         ] as [$label, $color])
-        <span class="skill-tag flex items-center gap-2 bg-slate-50 border border-slate-200
-                     text-slate-500 text-xs px-3 py-1.5 rounded-full cursor-default">
+        <span class="skill-tag flex items-center gap-2 bg-zinc-900/50 border border-zinc-800
+                     text-zinc-400 text-xs px-3 py-1.5 rounded-full cursor-default">
           <span class="w-1.5 h-1.5 rounded-full" style="background:{{ $color }}"></span>
           {{ $label }}
         </span>
@@ -56,19 +56,19 @@
     </div>
 
     {{-- Panel kanan: foto + stats + sosial --}}
-    <div class="bg-slate-50 border-l border-slate-100 flex flex-col items-center
+    <div class="bg-zinc-900/30 border-l border-zinc-800/80 flex flex-col items-center
                 justify-center gap-5 py-10 px-6">
 
       {{-- Avatar --}}
       <div class="relative float-anim reveal delay-300">
         <div class="w-36 h-36 rounded-full border-2 ring-pulse flex items-center justify-center">
-          <div class="w-[122px] h-[122px] rounded-full bg-blue-100 overflow-hidden
+          <div class="w-[122px] h-[122px] rounded-full bg-indigo-500/20 overflow-hidden
                       flex flex-col items-center justify-center">
             <img src="{{ asset('images/photo.jpg') }}" class="w-full h-full object-cover" alt="Foto">
           </div>
         </div>
         <span class="absolute bottom-1 right-1 w-5 h-5 bg-emerald-500 rounded-full
-                     border-2 border-slate-50 flex items-center justify-center">
+                     border-2 border-zinc-950 flex items-center justify-center">
           <svg class="w-2.5 h-2.5" fill="none" stroke="white" stroke-width="2.5"
                viewBox="0 0 10 10">
             <polyline points="2,5 4,7 8,3"/>
@@ -80,13 +80,13 @@
       <div class="grid grid-cols-2 gap-2 w-full reveal delay-400">
         @foreach([
           ['4', 'Semester'],
-          ['5+', 'Project Kompleks'],
+          ['4+', 'Project Kompleks'],
           ['90%', 'Github Repos'],
           ['6', 'Tech Stack'],
         ] as [$num, $label])
-        <div class="bg-white border border-slate-100 rounded-xl p-3 text-center">
-          <div class="text-xl font-semibold text-blue-600">{{ $num }}</div>
-          <div class="text-[11px] text-slate-400 mt-0.5">{{ $label }}</div>
+        <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-3 text-center">
+          <div class="text-xl font-semibold text-indigo-400">{{ $num }}</div>
+          <div class="text-[11px] text-zinc-500 mt-0.5">{{ $label }}</div>
         </div>
         @endforeach
       </div>
@@ -98,9 +98,9 @@
           ['LinkedIn', 'https://www.linkedin.com/in/faiz-azzam-attanthowi/', 'M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z M4 6a2 2 0 100-4 2 2 0 000 4z'],
         ] as [$name, $link, $path])
         <a href="{{ $link }}" target="_blank" rel="noopener noreferrer" title="{{ $name }}"
-           class="w-9 h-9 bg-white border border-slate-200 rounded-lg flex items-center
-                  justify-center hover:border-blue-300 hover:bg-blue-50 transition-all group">
-          <svg class="w-4 h-4 fill-slate-400 group-hover:fill-blue-500 transition-colors"
+           class="w-9 h-9 bg-zinc-900 border border-zinc-800 rounded-lg flex items-center
+                  justify-center hover:border-indigo-500/50 hover:bg-indigo-500/10 transition-all group">
+          <svg class="w-4 h-4 fill-zinc-500 group-hover:fill-indigo-400 transition-colors"
                viewBox="0 0 24 24">
             <path d="{{ $path }}"/>
           </svg>
@@ -112,9 +112,9 @@
 </section>
 
 {{-- ═══════════ ABOUT ═══════════ --}}
-<section id="about" class="max-w-5xl mx-auto px-6 py-16 border-b border-slate-100">
-  <p class="text-xs text-blue-500 tracking-widest font-medium mb-2 reveal">ABOUT ME</p>
-  <h2 class="text-2xl font-light text-slate-900 mb-8 reveal delay-100">
+<section id="about" class="max-w-5xl mx-auto px-6 py-16 border-b border-zinc-800/80">
+  <p class="text-xs text-indigo-400 tracking-widest font-medium mb-2 reveal">ABOUT ME</p>
+  <h2 class="text-2xl font-light text-zinc-100 mb-8 reveal delay-100">
     Kenapa bekerja sama dengan saya?
   </h2>
   <div class="grid grid-cols-2 gap-3 mb-6">
@@ -128,24 +128,24 @@
       ['M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2 M9 11a4 4 0 100-8 4 4 0 000 8z M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75', 'Kolaborasi tim',
        'Bekerja secara kooperatif dalam ekosistem kolaborasi codebase. Sangat familiar dengan version control (Git/GitHub) dan dinamika tim, mulai dari branch management, pengelolaan workspace bersama, hingga resolusi merge conflict dengan komunikasi yang proaktif.'],
     ] as $i => [$icon, $title, $desc])
-    <div class="reveal delay-{{ ($i+1)*100 }} bg-white border border-slate-100 rounded-xl p-5
-                hover:border-blue-200 hover:-translate-y-1 transition-all cursor-default group">
-      <div class="w-8 h-8 bg-blue-50 rounded-lg flex items-center justify-center mb-3
-                  group-hover:bg-blue-100 transition-colors">
-        <svg class="w-4 h-4" fill="none" stroke="#3b82f6" stroke-width="1.5"
+    <div class="reveal delay-{{ ($i+1)*100 }} bg-zinc-900 border border-zinc-800 rounded-xl p-5
+                hover:border-indigo-500/40 hover:-translate-y-1 transition-all cursor-default group">
+      <div class="w-8 h-8 bg-indigo-500/10 rounded-lg flex items-center justify-center mb-3
+                  group-hover:bg-indigo-500/20 transition-colors">
+        <svg class="w-4 h-4" fill="none" stroke="#818cf8" stroke-width="1.5"
              viewBox="0 0 24 24">
           <path d="{{ $icon }}"/>
         </svg>
       </div>
-      <h3 class="text-sm font-medium text-slate-800 mb-1.5">{{ $title }}</h3>
-      <p class="text-xs text-slate-500 leading-relaxed">{{ $desc }}</p>
+      <h3 class="text-sm font-medium text-zinc-200 mb-1.5">{{ $title }}</h3>
+      <p class="text-xs text-zinc-500 leading-relaxed">{{ $desc }}</p>
     </div>
     @endforeach
   </div>
   <div class="flex flex-wrap gap-2 reveal delay-500">
-    @foreach(['Laravel 12','PHP','Vue 3','Inertia.js','Flutter','YOLOv8',
-              'TailwindCSS','MySQL','PosgreSQL','Docker','Nginx','GitHub Actions'] as $sk)
-    <span class="skill-tag bg-slate-50 border border-slate-200 text-slate-500
+    @foreach(['Laravel 12','PHP','Golang','JavaScript','Flutter','YOLOv8',
+              'TailwindCSS','MySQL','PostgreSQL','Docker','GitHub Actions'] as $sk)
+    <span class="skill-tag bg-zinc-900/50 border border-zinc-800 text-zinc-400
                  text-xs px-3 py-1.5 rounded-md cursor-default">
       {{ $sk }}
     </span>
@@ -154,50 +154,63 @@
 </section>
 
 {{-- ═══════════ PORTFOLIO ═══════════ --}}
-<section id="portfolio" class="max-w-5xl mx-auto px-6 py-16 border-b border-slate-100 bg-slate-50/50">
+<section id="portfolio" class="max-w-5xl mx-auto px-6 py-16 border-b border-zinc-800/80 bg-zinc-950">
   <div class="flex justify-between items-end mb-8">
     <div class="reveal">
-      <p class="text-xs text-blue-500 tracking-widest font-medium mb-2">PORTFOLIO</p>
-      <h2 class="text-2xl font-light text-slate-900">Project pilihan</h2>
+      <p class="text-xs text-indigo-400 tracking-widest font-medium mb-2">PORTFOLIO</p>
+      <h2 class="text-2xl font-light text-zinc-100">Project pilihan</h2>
     </div>
-    <a href="{{ route('portfolio') }}"
-       class="reveal text-sm text-blue-500 hover:text-blue-700 flex items-center gap-1
-              group transition-colors">
-      Lihat semua
-      <span class="group-hover:translate-x-1 transition-transform inline-block">→</span>
-    </a>
   </div>
   <div class="grid grid-cols-3 gap-4">
     @foreach($featuredProjects as $i => $project)
-    <a href="{{ route('portfolio.show', $project) }}"
-       class="proj-card reveal delay-{{ ($i+1)*100 }} bg-white border border-slate-100
+    <a href="{{ $project->github_url ?? '#' }}"
+       target="_blank" rel="noopener noreferrer"
+       class="proj-card reveal delay-{{ ($i+1)*100 }} bg-zinc-900 border border-zinc-800
               rounded-xl overflow-hidden group block">
-      <div class="h-24 flex items-center justify-center relative
-                  {{ $loop->index === 0 ? 'bg-blue-50' : ($loop->index === 1 ? 'bg-sky-50' : 'bg-emerald-50') }}">
-        <div class="w-10 h-10 rounded-xl flex items-center justify-center
-                    {{ $loop->index === 0 ? 'bg-blue-100' : ($loop->index === 1 ? 'bg-sky-100' : 'bg-emerald-100') }}">
-          <svg class="w-5 h-5" fill="none" stroke-width="1.5" viewBox="0 0 24 24"
-               stroke="{{ $loop->index === 0 ? '#1d4ed8' : ($loop->index === 1 ? '#0369a1' : '#15803d') }}">
-            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-          </svg>
-        </div>
-        <div class="absolute top-2.5 right-3 flex gap-1">
+      <div class="h-40 flex items-center justify-center relative bg-zinc-800/50 overflow-hidden">
+        @if($project->image)
+          @if($project->slug === 'chloris-ai-plant-disease-detector')
+            <div class="w-full h-full flex justify-center items-end bg-zinc-800/80 overflow-hidden relative group-hover:bg-zinc-800 transition-colors">
+              <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-24 h-24 bg-emerald-500/10 blur-xl rounded-full"></div>
+              {{-- Android Phone frame --}}
+              <div class="relative w-24 h-[130px] bg-zinc-950 border-[3px] border-zinc-700/50 rounded-t-[14px] flex flex-col group-hover:-translate-y-2 transition-transform duration-500 shadow-2xl z-10 translate-y-1">
+                <div class="absolute top-1 left-1/2 -translate-x-1/2 w-6 h-1 bg-zinc-700/80 rounded-full z-20"></div>
+                <div class="mt-3 overflow-hidden rounded-t-lg w-full h-full">
+                  <img src="{{ asset('images/projects/' . $project->image) }}" alt="{{ $project->title }}" class="w-full h-full object-cover object-top opacity-90 group-hover:opacity-100 transition-opacity">
+                </div>
+              </div>
+            </div>
+          @else
+            <img src="{{ asset('images/projects/' . $project->image) }}" alt="{{ $project->title }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          @endif
+        @else
+          <div class="h-24 w-full flex items-center justify-center relative
+                      {{ $loop->index === 0 ? 'bg-indigo-500/5' : ($loop->index === 1 ? 'bg-sky-500/5' : 'bg-emerald-500/5') }}">
+            <div class="w-10 h-10 rounded-xl flex items-center justify-center
+                        {{ $loop->index === 0 ? 'bg-indigo-500/10' : ($loop->index === 1 ? 'bg-sky-500/10' : 'bg-emerald-500/10') }}">
+              <svg class="w-5 h-5" fill="none" stroke-width="1.5" viewBox="0 0 24 24"
+                   stroke="{{ $loop->index === 0 ? '#818cf8' : ($loop->index === 1 ? '#38bdf8' : '#34d399') }}">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+          </div>
+        @endif
+        
+        <div class="absolute top-2.5 right-3 flex gap-1 z-10 backdrop-blur-md bg-zinc-950/40 px-2 py-1 rounded-full">
           @foreach(range(1,3) as $d)
-          <span class="w-1.5 h-1.5 rounded-full bg-current opacity-30"
-                style="color:{{ $loop->parent->index === 0 ? '#3b82f6' : ($loop->parent->index === 1 ? '#0ea5e9' : '#10b981') }}">
-          </span>
+          <span class="w-1.5 h-1.5 rounded-full bg-zinc-300 opacity-60"></span>
           @endforeach
         </div>
       </div>
       <div class="p-4">
-        <h3 class="text-sm font-medium text-slate-800 mb-1
-                   group-hover:text-blue-600 transition-colors">
+        <h3 class="text-sm font-medium text-zinc-200 mb-1
+                   group-hover:text-indigo-400 transition-colors">
           {{ $project->title }}
         </h3>
-        <p class="text-xs text-slate-400 mb-3 leading-relaxed">{{ $project->description }}</p>
+        <p class="text-xs text-zinc-500 mb-3 leading-relaxed">{{ $project->description }}</p>
         <div class="flex gap-1.5 flex-wrap">
           @foreach(array_slice($project->tech_stack ?? [], 0, 3) as $tech)
-          <span class="text-[11px] px-2 py-0.5 rounded bg-blue-50 text-blue-600">
+          <span class="text-[11px] px-2 py-0.5 rounded bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
             {{ $tech }}
           </span>
           @endforeach
@@ -209,10 +222,10 @@
 </section>
 
 {{-- ═══════════ CONTACT ═══════════ --}}
-<section class="max-w-5xl mx-auto px-6 py-16 bg-slate-50/50">
+<section class="max-w-5xl mx-auto px-6 py-16 bg-zinc-950">
   <div class="reveal mb-8">
-    <p class="text-xs text-blue-500 tracking-widest font-medium mb-2">CONTACT</p>
-    <h2 class="text-2xl font-light text-slate-900">Mulai percakapan</h2>
+    <p class="text-xs text-indigo-400 tracking-widest font-medium mb-2">CONTACT</p>
+    <h2 class="text-2xl font-light text-zinc-100">Mulai percakapan</h2>
   </div>
   <div class="grid grid-cols-[1fr_1.5fr] gap-6">
     <div class="flex flex-col gap-3 reveal delay-100">
@@ -222,34 +235,34 @@
         ['M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z M12 10m-3 0a3 3 0 106 0 3 3 0 00-6 0',
          'Lokasi', 'Malang, Jawa Timur'],
       ] as [$icon, $label, $val])
-      <div class="flex items-center gap-4 bg-white border border-slate-100 rounded-xl p-4
-                  hover:border-blue-200 transition-colors">
-        <div class="w-9 h-9 bg-blue-50 rounded-lg flex items-center justify-center flex-shrink-0">
-          <svg class="w-4 h-4" fill="none" stroke="#3b82f6" stroke-width="1.5"
+      <div class="flex items-center gap-4 bg-zinc-900 border border-zinc-800 rounded-xl p-4
+                  hover:border-indigo-500/40 transition-colors">
+        <div class="w-9 h-9 bg-indigo-500/10 rounded-lg flex items-center justify-center flex-shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="#818cf8" stroke-width="1.5"
                viewBox="0 0 24 24">
             <path d="{{ $icon }}"/>
           </svg>
         </div>
         <div>
-          <p class="text-[11px] text-slate-400 mb-0.5">{{ $label }}</p>
-          <p class="text-sm text-slate-800">{{ $val }}</p>
+          <p class="text-[11px] text-zinc-500 mb-0.5">{{ $label }}</p>
+          <p class="text-sm text-zinc-200">{{ $val }}</p>
         </div>
       </div>
       @endforeach
-      <div class="flex items-center gap-3 bg-emerald-50 border border-emerald-100 rounded-xl p-4">
+      <div class="flex items-center gap-3 bg-emerald-500/10 border border-emerald-500/20 rounded-xl p-4">
         <span class="w-2 h-2 bg-emerald-500 rounded-full dot-pulse flex-shrink-0"></span>
-        <p class="text-xs text-emerald-700 leading-relaxed">
+        <p class="text-xs text-emerald-400 leading-relaxed">
           Saat ini tersedia untuk freelance project dan full-time remote.
         </p>
       </div>
     </div>
 
     <form action="{{ route('contact.send') }}" method="POST"
-          class="reveal delay-200 bg-white border border-slate-100 rounded-xl p-6
+          class="reveal delay-200 bg-zinc-900 border border-zinc-800 rounded-xl p-6
                  flex flex-col gap-3">
       @csrf
       @if(session('success'))
-      <div class="bg-emerald-50 border border-emerald-100 text-emerald-700 text-sm
+      <div class="bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-sm
                   px-4 py-3 rounded-lg">
         {{ session('success') }}
       </div>
@@ -258,45 +271,45 @@
         <div>
           <input name="name" type="text" placeholder="Nama lengkap"
                  value="{{ old('name') }}"
-                 class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-2.5
-                        text-sm text-slate-800 placeholder-slate-300
-                        focus:outline-none focus:border-blue-400 transition-colors">
+                 class="w-full bg-zinc-900/50 border border-zinc-800 rounded-lg px-4 py-2.5
+                        text-sm text-zinc-200 placeholder-zinc-600
+                        focus:outline-none focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/50 transition-colors">
           @error('name')
-            <p class="text-xs text-red-500 mt-1">{{ $message }}</p>
+            <p class="text-xs text-red-400 mt-1">{{ $message }}</p>
           @enderror
         </div>
         <div>
           <input name="email" type="email" placeholder="Email"
                  value="{{ old('email') }}"
-                 class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-2.5
-                        text-sm text-slate-800 placeholder-slate-300
-                        focus:outline-none focus:border-blue-400 transition-colors">
+                 class="w-full bg-zinc-900/50 border border-zinc-800 rounded-lg px-4 py-2.5
+                        text-sm text-zinc-200 placeholder-zinc-600
+                        focus:outline-none focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/50 transition-colors">
           @error('email')
-            <p class="text-xs text-red-500 mt-1">{{ $message }}</p>
+            <p class="text-xs text-red-400 mt-1">{{ $message }}</p>
           @enderror
         </div>
       </div>
       <input name="subject" type="text" placeholder="Subject"
              value="{{ old('subject') }}"
-             class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-2.5
-                    text-sm text-slate-800 placeholder-slate-300
-                    focus:outline-none focus:border-blue-400 transition-colors">
+             class="w-full bg-zinc-900/50 border border-zinc-800 rounded-lg px-4 py-2.5
+                    text-sm text-zinc-200 placeholder-zinc-600
+                    focus:outline-none focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/50 transition-colors">
       @error('subject')
-        <p class="text-xs text-red-500 mt-1">{{ $message }}</p>
+        <p class="text-xs text-red-400 mt-1">{{ $message }}</p>
       @enderror
       <textarea name="message" rows="4" placeholder="Ceritakan project Anda..."
-                class="w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-2.5
-                       text-sm text-slate-800 placeholder-slate-300 resize-none
-                       focus:outline-none focus:border-blue-400 transition-colors">{{ old('message') }}</textarea>
+                class="w-full bg-zinc-900/50 border border-zinc-800 rounded-lg px-4 py-2.5
+                       text-sm text-zinc-200 placeholder-zinc-600 resize-none
+                       focus:outline-none focus:border-indigo-500/50 focus:ring-1 focus:ring-indigo-500/50 transition-colors">{{ old('message') }}</textarea>
       @error('message')
-        <p class="text-xs text-red-500 mt-1">{{ $message }}</p>
+        <p class="text-xs text-red-400 mt-1">{{ $message }}</p>
       @enderror
       <button type="submit"
-              class="btn-ripple w-fit bg-blue-600 hover:bg-blue-700 text-white text-sm
+              class="btn-ripple w-fit bg-indigo-600 hover:bg-indigo-500 text-white text-sm
                      px-6 py-2.5 rounded-lg transition-all hover:-translate-y-0.5
-                     flex items-center gap-2">
+                     flex items-center gap-2 border border-indigo-500/50">
         Kirim pesan
-        <svg class="w-3.5 h-3.5" fill="none" stroke="white" stroke-width="2"
+        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2"
              viewBox="0 0 24 24">
           <line x1="22" y1="2" x2="11" y2="13"/>
           <polygon points="22 2 15 22 11 13 2 9 22 2"/>

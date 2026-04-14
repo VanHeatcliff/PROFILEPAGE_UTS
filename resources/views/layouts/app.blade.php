@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<html lang="id" class="scroll-smooth dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,25 +7,25 @@
   <meta name="description" content="@yield('meta_desc', 'Full Stack Laravel Developer')">
   @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="bg-white text-slate-900 antialiased">
+<body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-indigo-500/30">
 
   {{-- Navbar --}}
-  <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-100">
+  <nav class="sticky top-0 z-50 bg-zinc-950/80 backdrop-blur border-b border-zinc-900">
     <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
       <div class="flex items-center gap-2">
         
       </div>
       <div class="flex items-center gap-1">
         <a href="{{ route('home') }}#about"
-           class="text-sm text-slate-500 px-4 py-2 rounded-full hover:text-blue-600 hover:bg-blue-50 transition-all">
+           class="text-sm text-zinc-400 px-4 py-2 rounded-full hover:text-zinc-100 hover:bg-zinc-900 transition-all">
           About
         </a>
         <a href="{{ route('home') }}#portfolio"
-           class="text-sm text-slate-500 px-4 py-2 rounded-full hover:text-blue-600 hover:bg-blue-50 transition-all">
+           class="text-sm text-zinc-400 px-4 py-2 rounded-full hover:text-zinc-100 hover:bg-zinc-900 transition-all">
           Portfolio
         </a>
         <a href="{{ route('contact') }}"
-           class="text-sm text-blue-600 bg-blue-50 border border-blue-200 px-4 py-2 rounded-full hover:bg-blue-100 transition-all ml-2">
+           class="text-sm text-zinc-100 bg-zinc-900 border border-zinc-800 px-4 py-2 rounded-full hover:bg-zinc-800 transition-all ml-2">
           Hire me
         </a>
       </div>
@@ -34,17 +34,17 @@
 
   <main>@yield('content')</main>
 
-  <footer class="border-t border-slate-100 bg-slate-50 py-8 mt-0">
+  <footer class="border-t border-zinc-900 bg-zinc-950 py-8 mt-0">
     <div class="max-w-5xl mx-auto px-6 flex justify-between items-center">
-      <p class="text-xs text-slate-400">
-        Built with <span class="text-blue-500">Laravel</span> &amp; TailwindCSS
+      <p class="text-xs text-zinc-500">
+        Built with <span class="text-indigo-400">Laravel</span> &amp; TailwindCSS
         &mdash; &copy; {{ date('Y') }} Faiz Azzam Attanthowi
       </p>
       <div class="flex gap-6">
         <a href="https://github.com/VanHeatcliff"
-           class="text-xs text-slate-400 hover:text-blue-500 transition-colors">GitHub</a>
+           class="text-xs text-zinc-500 hover:text-indigo-400 transition-colors">GitHub</a>
         <a href="https://www.linkedin.com/in/faiz-azzam-attanthowi/"
-           class="text-xs text-slate-400 hover:text-blue-500 transition-colors">LinkedIn</a>
+           class="text-xs text-zinc-500 hover:text-indigo-400 transition-colors">LinkedIn</a>
       </div>
     </div>
   </footer>
